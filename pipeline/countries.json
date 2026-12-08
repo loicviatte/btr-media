@@ -205,5 +205,22 @@
    "Joanna",
    "Wargala"
   ]
+ },
+ "hungary": {
+  "no": 16,
+  "name": "Hungary",
+  "guest": "Flavia Cacace",
+  "guest_lines": [
+   "Flavia",
+   "Cacace"
+  ],
+  "blob": "74f17a1d835050bc696b96781ce353f9",
+  "wh": [
+   900,
+   546
+  ],
+  "display": "Hungary",
+  "tag": "Hungary",
+  "music": "“Bolyongó”, Margaret Island"
  }
 }

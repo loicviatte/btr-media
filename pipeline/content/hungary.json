@@ -1,0 +1,138 @@
+{
+ "country": "HUNGARY",
+ "country_lines": [
+  "HUNGARY"
+ ],
+ "s2": {
+  "answer": "YES.",
+  "p1": "The **Hungarian DanceSport Association** (MTáSZ) was founded in **1985** and is Hungary’s WDSF member.",
+  "p2": "The first Hungarian championship came in the early 1960s. In **2014**, the ==Olympic Committee== fully recognised the federation."
+ },
+ "s3": {
+  "number": "3,500",
+  "line1": "licensed",
+  "line2": "competitors",
+  "p": "hold a **competition licence** with Hungary’s DanceSport federation, says its 2026 plan. It estimates about **100,000** people dance seriously without competing."
+ },
+ "s4": {
+  "top": "One last",
+  "key": "DANCE",
+  "bottom": "2024",
+  "p1": "Dancing for Hungary, **Andrea Silvestri** and **Martina Váradi** won the WDSF Professional Latin world title at home, in Budapest’s **Ludovika Arena**.",
+  "p2": "Then, right after the prize-giving, they ==announced their retirement==. Their World Championship record together went back to **2007**."
+ },
+ "s5": [
+  {
+   "name": "CSÁRDÁS",
+   "meta": "FIRST NAMED 1835 · COUPLES",
+   "p": "Named after the **csárda**, a roadside tavern. It opens slow (**lassú**) and ends fast (**friss**). It spread in the 1800s with national feeling against Habsburg rule."
+  },
+  {
+   "name": "LEGÉNYES",
+   "meta": "MEN’S SOLO · TRANSYLVANIA",
+   "p": "A young man dances **solo in front of the band**, while girls waiting to dance circle around him. In Kalotaszeg and Mezőség (Romania) it grew into a **virtuoso** form."
+  }
+ ],
+ "s6": {
+  "top": "Danced",
+  "key": "INTO",
+  "bottom": "the army",
+  "y1": "",
+  "y2": "",
+  "p": "From **1715**, Austrian army recruiters used **verbunk** songs and dances to sell soldiering. Drink their wine, wear the soldier’s cap: you were in, often for ==10 to 12 years==."
+ },
+ "s7": {
+  "year": "1972",
+  "line1": "First táncház",
+  "line2": "in Budapest",
+  "p": "Young dancers brought village dances from **Szék**, Transylvania (now Romania), to Liszt Ferenc Square. In 2011 UNESCO listed the **dance house** method as a model.",
+  "tag": "BUDAPEST 2025",
+  "p2": "Hungary hosted the **WDSF Stage Dance** World Championships in Gyál, near Budapest, with athletes from **19 countries**. Luca Gereb took ==silver== in Show Dance solo."
+ },
+ "sources": [
+  {
+   "claim": "Hungarian DanceSport Association fully recognised by the Hungarian Olympic Committee (letter dated 6 Oct; WDSF news 24 Oct 2014)",
+   "url": "https://www.worlddancesport.org/News/NOC-Recognition-in-Hungary-1655"
+  },
+  {
+   "claim": "WDSF member list includes Hungary: Hungarian Dancesport Association, recognised by its NOC",
+   "url": "https://en.wikipedia.org/wiki/World_DanceSport_Federation"
+  },
+  {
+   "claim": "MTáSZ founded in 1985; first Hungarian championship in the early 1960s; member of WDSF (MTáSZ marketing strategy 2019-2021)",
+   "url": "https://kimittud.hu/request/13936/response/20666/attach/html/3/Marketing%20strate%20gia%20MTaSz%202019%202021.pdf.html"
+  },
+  {
+   "claim": "MTáSZ bylaws 2025: official name Magyar TáncSport Szakszövetség, English Hungarian DanceSport Association (HDSA); represents Hungary in WDSF",
+   "url": "https://mtasz.hu/wp-content/uploads/2025/09/MTaSZ-Alapszabaly_2025-1.pdf"
+  },
+  {
+   "claim": "Hungarian DanceSport Association marked its 40th anniversary in 2025; Stage Dance WCH at Gyáli Sport Hall, Gyál, Budapest, 12-14 Dec 2025, 19 countries",
+   "url": "https://www.worlddancesport.org/News/2025-wdsf-world-championship-stage-dance-day-1-budapest-3698"
+  },
+  {
+   "claim": "MTáSZ 2026 plan: about 3,500 people hold a competition licence; about 100,000 practise seriously without competing (estimate). (The 'world title in every pair category' line is from the acrobatic rock and roll section: not used)",
+   "url": "https://mtasz.hu/wp-content/uploads/2026/04/5.-napirend_2026.-evi-szakmai-es-penzugyi-terv.pdf"
+  },
+  {
+   "claim": "2024 WDSF PD World Championship Latin, Ludovika Arena, Budapest, 23 Mar 2024: Andrea Silvestri & Martina Varadi (HUN) 1st; announced retirement after the prize presentation",
+   "url": "https://www.worlddancesport.org/News/2024-WDSF-PD-WCH-LAT-Version-2-3426"
+  },
+  {
+   "claim": "Couple record: danced for Hungary; World Championship results from 2007 (Vilnius) to 2024 (1st, PD Latin, Budapest); retired",
+   "url": "https://worlddancesport.org/Couples/Andrea-Silvestri-and-Martina-Varadi-453037"
+  },
+  {
+   "claim": "Csárdás: name first appears in 1835 (Rózsavölgyi, lassú csárdás); spread in the second quarter of the 19th century with national feeling and resistance to Habsburg rule. Legényes: solo before the band, girls circle around; most complex in Kalotaszeg and Mezőség. Verbunk: from German werben; Austrian army recruited from 1715 (this source says until 1868; other sources say recruiting ended 1849, so no end date used) with songs and dances; drinking the wine and wearing the soldier's cap meant enlistment, many served 10-12 years",
+   "url": "https://mek.oszk.hu/02700/02790/html/122.html"
+  },
+  {
+   "claim": "Csárdás named after csárda, a roadside tavern; lassú (slow) and friss (fast)",
+   "url": "https://en.wikipedia.org/wiki/Cs%C3%A1rd%C3%A1s"
+  },
+  {
+   "claim": "Cross-check: czardas begins with a slow lassú then a fast friss; courting couple dance; developed in the 19th century",
+   "url": "https://www.britannica.com/eb/article-9028454/czardas"
+  },
+  {
+   "claim": "Cross-check: verbunkos accompaniment of recruiting from around 1760; csárdás literature since 1835",
+   "url": "https://www.mek.oszk.hu/02100/02172/html/6.html"
+  },
+  {
+   "claim": "Cross-check: verbunkos from German Werbung, played during Habsburg military recruiting (Wikipedia notes conscription introduced in 1849)",
+   "url": "https://en.wikipedia.org/wiki/Verbunkos"
+  },
+  {
+   "claim": "Legényes = men's dances, solo men's dances stress technical virtuosity; Szék dance house inspired the movement",
+   "url": "https://festival.si.edu/2013/hungarian-heritage/music-and-dance/smithsonian"
+  },
+  {
+   "claim": "Táncház method selected in 2011 (6.COM) on UNESCO's Register of Good Safeguarding Practices; learning by watching and imitating, live music",
+   "url": "https://ich.unesco.org/en/BSP/tanchaz-method-a-hungarian-model-for-the-transmission-of-intangible-cultural-heritage-00515"
+  },
+  {
+   "claim": "First urban dance house on Liszt Ferenc Square, Budapest, 6 May 1972 (Hagyományok Háza)",
+   "url": "https://hagyomanyokhaza.hu/en/programme/xi-dance-house-day-50-years-dance-house"
+  },
+  {
+   "claim": "Cross-check: first Folk Dance House 6 May 1972 in Budapest, motto 'Dance, like they dance in Szék' (Hungarikum)",
+   "url": "https://hungarikum.hu/en/node/7189"
+  },
+  {
+   "claim": "Nomination file: first modern táncház 1972 at the Writers' Bookshop, Liszt Ferenc tér (gives 5 May, so day not used)",
+   "url": "https://szellemikulturalisorokseg.hu/doks/Tanchaz-method.pdf"
+  },
+  {
+   "claim": "2025 WDSF World Championship Stage Dance, Gyál/Budapest, 12-14 Dec 2025, athletes from 19 countries; Gereb Luca Zsuzsanna (HUN) silver, Show Dance Stage Solo Female Adult",
+   "url": "https://www.worlddancesport.org/News/budapest-2025-wdsf-world-championship-stage-dance-final-day-3705"
+  },
+  {
+   "claim": "Cross-check: Habsburg army recruiting with music from the 1710s; recruitment practices ended in 1849 (conflicts with 1868 end date, so span dropped)",
+   "url": "https://ernie.uva.nl/viewer.p/21/56/object/122-160635"
+  },
+  {
+   "claim": "Szék is in Mezőség, Transylvania; Ferenc Novák took students there; motto 'Dance, like they dance in Szék'",
+   "url": "https://hungarikum.hu/en/node/7189"
+  }
+ ]
+}
