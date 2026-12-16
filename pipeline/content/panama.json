@@ -1,0 +1,170 @@
+{
+ "country": "PANAMA",
+ "country_lines": [
+  "PANAMA"
+ ],
+ "s2": {
+  "answer": "BARELY.",
+  "p1": "Panama has been a **provisional WDSF member** since 2021, through the Asociación Panameña de Baile Deportivo. In 2023 it was building up **breaking**.",
+  "p2": "In 2014, La Prensa profiled a ballroom studio teaching foxtrot and cha-cha. At the 2013 **World Latin Dance Cup** (salsa), two Panamanian men took ==2nd== in same-gender couples."
+ },
+ "s3": {
+  "number": "276,000",
+  "line1": "people in",
+  "line2": "Las Tablas",
+  "p": "came for the **Desfile de las Mil Polleras** in January 2025, according to Panama’s tourism authority. Over **100 delegations** parade in pollera, to tamborito and cumbia."
+ },
+ "s4": {
+  "top": "Margot",
+  "key": "FONTEYN",
+  "bottom": "in Panama",
+  "p1": "The Royal Ballet star married **Roberto ‘Tito’ Arias**, son of a former Panamanian president. In 1959 she was ==briefly jailed== in Panama, accused in an arms case.",
+  "p2": "After he was shot and paralysed in 1964, she nursed him until his death. She lived on a farm near **San Carlos** and died in Panama City in **1991**."
+ },
+ "s5": [
+  {
+   "name": "TAMBORITO",
+   "meta": "NATIONAL · 17TH-CENTURY ROOTS",
+   "p": "The national couple’s dance, with roots in the **17th century**. A woman, the **cantalante**, leads the song while a circle claps and three drums answer."
+  },
+  {
+   "name": "PUNTO",
+   "meta": "PASEO · ZAPATEO · SEGUIDILLA",
+   "p": "A couple’s dance of **skill and grace**. In 2024, the Mil Polleras parade ==stopped at 5 p.m.== so people could dance it, partnered or alone."
+  }
+ ],
+ "s6": {
+  "top": "Dressed",
+  "key": "BACKWARDS",
+  "bottom": "on purpose",
+  "y1": "",
+  "y2": "",
+  "p": "In **congo** culture, born of enslaved people who rebelled, men dressed backwards to mock their masters. They also speak backwards: ==reversina==, mixing four languages."
+ },
+ "s7": {
+  "year": "1949",
+  "line1": "Guararé’s",
+  "line2": "folk festival",
+  "p": "**Manuel F. Zárate** founded the **Festival Nacional de la Mejorana** in Guararé, when rural folk culture was seen as old-fashioned. It turned 75 in 2024.",
+  "tag": "BALLET FEST 2026",
+  "p2": "The first **Panamá Ballet Fest** opened in June with ==100+ dancers from 11 countries==, in homage to Margot Fonteyn."
+ },
+ "sources": [
+  {
+   "claim": "WDSF member page: Asociación Panameña de Baile Deportivo (APB), Provisional member since 20 Jan 2021, recognised by NOC, president Luis Ricardo Campbell Montilla; no member athletes listed; 'No competitions so far'",
+   "url": "https://www.worlddancesport.org/Members/Asociación-Panameña-de-Baile-Deportivo-1925"
+  },
+  {
+   "claim": "APB (president Luis Campbell) works on competitive breaking: sent two athletes to the first Panamericano de Breaking (May 2023); club Stylez; aims for Pan American Games (La Prensa, 29 Oct 2023)",
+   "url": "https://www.prensa.com/deportes/el-breakdance-istmeno-busca-el-siguiente-nivel/"
+  },
+  {
+   "claim": "Maryelín Barahona's Let's Dance Ballroom Studio in Panama, teaching foxtrot, cha-cha, tango, waltz, salsa, rumba, swing (La Prensa, 9 Feb 2014)",
+   "url": "https://www.prensa.com/danza_0_3864363590.html"
+  },
+  {
+   "claim": "Salsa y Sabor at the 5th World Latin Dance Cup, Miami, Dec 2014; previous year (2013) was Panama's first participation, Tony Navarro and Javier Acuña 2nd worldwide in Same-Gender Couples (La Estrella, Dec 2014)",
+   "url": "https://www.laestrella.com.pa/vida-y-cultura/cultura/copa-salsa-sabor-mundial-CPLE245326"
+  },
+  {
+   "claim": "Panamanians almost always move to merengue or salsa; salsa as a nightlife hobby (La Prensa, 29 May 2011) [no longer used on slides]",
+   "url": "https://www.prensa.com/impresa/Bailar-salsa_0_3124187636.html"
+  },
+  {
+   "claim": "Ministry of Culture: 2025 Mil Polleras edition, cited by ATP's Gloria De León, more than 276,000 attendees, $41M+ impact; 2026 parade 17 Jan, Las Tablas, 105 delegations",
+   "url": "https://micultura.gob.pa/en/?p=301123"
+  },
+  {
+   "claim": "Cross-check: 2025 parade (11 Jan 2025) attracted more than 276,938 people, ATP estimate (TVN, 15 Jan 2025; Newsroom Panama, 18 Jan 2025)",
+   "url": "https://www.tvn-2.com/nacionales/desfile-mil-polleras-dejo-impacto_1_2172906.html"
+  },
+  {
+   "claim": "Cross-check: 105 delegations confirmed for 2025, about 10,000 empolleradas and 250,000 visitors expected; parade established by Law 116 of 10 Dec 2013 (La Prensa, 11 Jan 2025)",
+   "url": "https://www.prensa.com/economia/desfile-de-las-mil-polleras-generara-60-millones-en-actividad-economica/"
+  },
+  {
+   "claim": "Cross-check: 2024 parade, more than 90 delegations, about 250,000 people (Panamá América, 13 Jan 2024)",
+   "url": "https://www.panamaamerica.com.pa/provincias/miles-de-polleras-colorearon-las-calles-de-las-tablas-1231100"
+  },
+  {
+   "claim": "2026 parade: 15th edition, over 100 delegations (108 expected), authentic polleras only, regional music such as cumbia, tamborito, saloma (Tico Times, 13 Jan 2026)",
+   "url": "https://ticotimes.net/2026/01/13/panamas-iconic-thousand-polleras-parade-in-los-santos"
+  },
+  {
+   "claim": "2026 parade figures: 105 delegations, 20,000+ participants (attendance figure in article is garbled, not used) (La Estrella, 19 Jan 2026)",
+   "url": "https://www.laestrella.com.pa/panama/nacional/desfile-de-las-mil-polleras-genera-b-43-millones-y-confirma-su-peso-como-motor-del-turismo-cultural-HI19226515"
+  },
+  {
+   "claim": "Fonteyn married Roberto 'Tito' Arias, Panamanian politician; 1959 arms-smuggling case, she was briefly jailed and deported; 1964 shooting left Arias paralysed; farm La Quinta Pata, El Higo de San Carlos; died 1991; remains in Panama (Panamá América, May 2019). Gives marriage year 1956 (Kennedy Center says 1955, so no year used); shooting motive disputed, not used",
+   "url": "https://www.panamaamerica.com.pa/variedades/margot-fonteyn-la-dama-del-ballet-1135520"
+  },
+  {
+   "claim": "Fonteyn danced for the Royal Ballet; prima ballerina assoluta 1979; married the son of a former Panamanian president; he was paralysed in a 1964 attack, she nursed him until his death in 1989",
+   "url": "https://www.kennedy-center.org/artists/f/fo-fz/margot-fonteyn/"
+  },
+  {
+   "claim": "Fonteyn died in a Panama City hospital, 21 Feb 1991, age 71; lived on a beachfront ranch outside San Carlos; husband Roberto Arias died Nov 1989 (Seattle Times, 21 Feb 1991)",
+   "url": "https://archive.seattletimes.com/archive/19910221/1267372/margot-fonteyn-dies-at-71"
+  },
+  {
+   "claim": "Cross-check: Fonteyn was held in a Panama prison cell in 1959, freed within a day and allowed to leave the country (Smithsonian Magazine)",
+   "url": "https://www.smithsonianmag.com/history/the-great-ballerina-was-not-the-greatest-revolutionary-510622/"
+  },
+  {
+   "claim": "Tamborito: national song and dance of Panama, as early as the 17th century; courtship couple dance in a circle; female lead singer (cantalante); estribillo claps; three drums (caja, repujador, repicador)",
+   "url": "https://en.wikipedia.org/wiki/Tamborito"
+  },
+  {
+   "claim": "Cross-check: tamborito 'most important expression of Panamanian folklore', melody rooted in the 17th century, lead singer a woman (cantalante), clapping, three drums in the centre of a circle",
+   "url": "https://movimientoafrolatino.org/en/2022/08/18/tamborito/"
+  },
+  {
+   "claim": "Cross-check 'national': RAE Diccionario histórico cites sources calling tamborito 'Baile nacional panameño' (1951) and 'Baile típico nacional' (ASALE 2010)",
+   "url": "https://www.rae.es/dhle/tamborito"
+  },
+  {
+   "claim": "Punto: couple dance showing skill, precision and grace; steps paseo, zapateo, escobillao, seguidilla; Punto Santeño the most popular variant",
+   "url": "https://en.wikipedia.org/wiki/Punto_music"
+  },
+  {
+   "claim": "Cross-check and 2024 moment: El Punto is a purely Panamanian couple's salon dance (donaire, precision, grace); at 5 p.m. the Las Tablas fire station siren sounded, the Mil Polleras parade stopped and people danced the punto, some partnered, some alone; done for the first time that year (Telemetro, 13 Jan 2024)",
+   "url": "https://www.telemetro.com/cultura/entretenimiento/desfile-las-mil-polleras-2024-asi-se-vivio-el-punto-las-5-n5957657/amp"
+  },
+  {
+   "claim": "UNESCO Representative List 2018 (13.COM): Ritual and festive expressions of the Congo culture, Panama; descendants of rebel enslaved people; barefoot dances; congo season 20 Jan to Ash Wednesday; diablos vs congos",
+   "url": "https://ich.unesco.org//RL/expresiones-rituales-y-festivas-de-la-cultura-congo-01383"
+  },
+  {
+   "claim": "Panama's congo inventory (UNESCO file): men wear clothes backwards, mocking their masters; speaking backwards ('reversina') mixing Spanish, English, French and Portuguese; mainly Colón province",
+   "url": "https://ich.unesco.org/doc/src/37045.pdf"
+  },
+  {
+   "claim": "Cross-check: men, 'en burla de sus amos, se vestían al revés' (Panamá América, 27 Nov 2019)",
+   "url": "https://www.panamaamerica.com.pa/variedades/la-vestimenta-de-la-cultura-congo-esta-adornada-de-varios-elementos-1150443"
+  },
+  {
+   "claim": "Cross-check: congo culture inscribed by UNESCO in 2018 (Port-Louis); descendants of cimarrones; Portobelo festival of congos and diablos (La Estrella, Dec 2018)",
+   "url": "https://www.laestrella.com.pa/vida-y-cultura/cultura/congo-cultura-patrimonio-inmaterial-BQLE34715"
+  },
+  {
+   "claim": "Festival de la Mejorana created in 1949 by Manuel Fernando Zárate; 75 years in 2024; held 21-30 Sep 2024 in Guararé (La Estrella, 17 Sep 2024)",
+   "url": "https://www.laestrella.com.pa/vida-y-cultura/el-festival-de-la-mejorana-celebra-75-anos-aportando-a-la-identidad-cultural-CG8558260"
+  },
+  {
+   "claim": "Cross-check: festival created July 1949 at Prof. Manuel F. Zárate's invitation, held every September in Guararé (Panamá América, 29 Sep 2019)",
+   "url": "https://www.panamaamerica.com.pa/provincias/festival-de-guarare-le-rinde-tributo-al-folclore-nacional-1145239"
+  },
+  {
+   "claim": "Festival born in 1949 amid social change when rural folk culture was seen as old-fashioned; an effort to rescue it (La Estrella column, 16 Sep 2020)",
+   "url": "https://www.laestrella.com.pa/opinion/columnistas/contexto-historico-sociocultural-festival-guarareno-HOLE433361"
+  },
+  {
+   "claim": "Panamá Ballet Fest 2026 opening gala at the Ciudad de las Artes, homage to Dame Margot Fonteyn, more than 100 dancers from eleven countries (Panamá América, 5 Jun 2026)",
+   "url": "https://www.panamaamerica.com.pa/variedades/panama-ballet-fest-2026-rinde-homenaje-margot-fonteyn-y-celebra-el-talento-emergente-de"
+  },
+  {
+   "claim": "Cross-check: first edition of Panamá Ballet Fest opened 4 June 2026 at the Ciudad de las Artes, 100+ artists from 11 countries, in honour of Margot Fonteyn; runs to 7 June (La Estrella, 5 Jun 2026)",
+   "url": "https://www.laestrella.com.pa/vida-y-cultura/panama-ballet-fest-inaugura-su-primera-edicion-con-homenajes-a-figuras-historicas-de-la-danza-GA23014057"
+  }
+ ]
+}

@@ -222,5 +222,22 @@
   "display": "Hungary",
   "tag": "Hungary",
   "music": "“Bolyongó”, Margaret Island"
+ },
+ "panama": {
+  "no": 17,
+  "name": "Panama",
+  "guest": "Kristina Rihanoff",
+  "guest_lines": [
+   "Kristina",
+   "Rihanoff"
+  ],
+  "blob": "dd9bbd78e825c144af591488ab98a42e",
+  "wh": [
+   900,
+   370
+  ],
+  "display": "Panama",
+  "tag": "Panama",
+  "music": "“Reflexión”, Señor Loop"
  }
 }
